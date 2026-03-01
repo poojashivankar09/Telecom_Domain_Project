@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-01T16:21:26 IST" name="ContactList Suite" finished-at="2026-03-01T16:21:44 IST" duration-ms="17789">
+    <groups>
+    </groups>
+    <test started-at="2026-03-01T16:21:26 IST" name="ContactList Tests" finished-at="2026-03-01T16:21:44 IST" duration-ms="17789">
+      <class name="tests.ContactListTest">
+        <test-method is-config="true" signature="setupReport()[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:25 IST" name="setupReport" finished-at="2026-03-01T16:21:26 IST" duration-ms="757" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupReport -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:26 IST" name="setup" finished-at="2026-03-01T16:21:27 IST" duration-ms="752" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="addUser()[pri:1, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:27 IST" name="addUser" finished-at="2026-03-01T16:21:32 IST" duration-ms="4601" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:32 IST" name="getResult" finished-at="2026-03-01T16:21:32 IST" duration-ms="6" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addUser status=SUCCESS method=ContactListTest.addUser()[pri:1, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getUserProfile()[pri:2, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:32 IST" name="getUserProfile" finished-at="2026-03-01T16:21:33 IST" duration-ms="1507" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getUserProfile -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:33 IST" name="getResult" finished-at="2026-03-01T16:21:33 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getUserProfile status=SUCCESS method=ContactListTest.getUserProfile()[pri:2, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateUser()[pri:3, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:33 IST" name="updateUser" finished-at="2026-03-01T16:21:34 IST" duration-ms="1304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:34 IST" name="getResult" finished-at="2026-03-01T16:21:34 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateUser status=SUCCESS method=ContactListTest.updateUser()[pri:3, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="loginUser()[pri:4, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:34 IST" name="loginUser" finished-at="2026-03-01T16:21:36 IST" duration-ms="1370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:36 IST" name="getResult" finished-at="2026-03-01T16:21:36 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginUser status=SUCCESS method=ContactListTest.loginUser()[pri:4, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="addContact()[pri:5, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:36 IST" name="addContact" finished-at="2026-03-01T16:21:37 IST" duration-ms="1318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addContact -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:37 IST" name="getResult" finished-at="2026-03-01T16:21:37 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addContact status=SUCCESS method=ContactListTest.addContact()[pri:5, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getContactList()[pri:6, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:37 IST" name="getContactList" finished-at="2026-03-01T16:21:38 IST" duration-ms="1310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getContactList -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:38 IST" name="getResult" finished-at="2026-03-01T16:21:38 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getContactList status=SUCCESS method=ContactListTest.getContactList()[pri:6, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="getSingleContact()[pri:7, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:38 IST" name="getSingleContact" finished-at="2026-03-01T16:21:40 IST" duration-ms="1328" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getSingleContact -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:40 IST" name="getResult" finished-at="2026-03-01T16:21:40 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=getSingleContact status=SUCCESS method=ContactListTest.getSingleContact()[pri:7, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateContactPut()[pri:8, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:40 IST" name="updateContactPut" finished-at="2026-03-01T16:21:41 IST" duration-ms="1479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContactPut -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:41 IST" name="getResult" finished-at="2026-03-01T16:21:41 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateContactPut status=SUCCESS method=ContactListTest.updateContactPut()[pri:8, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="updateContactPatch()[pri:9, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:41 IST" name="updateContactPatch" finished-at="2026-03-01T16:21:43 IST" duration-ms="1391" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateContactPatch -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:43 IST" name="getResult" finished-at="2026-03-01T16:21:43 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=updateContactPatch status=SUCCESS method=ContactListTest.updateContactPatch()[pri:9, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method signature="logoutUser()[pri:10, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:43 IST" name="logoutUser" finished-at="2026-03-01T16:21:44 IST" duration-ms="1304" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutUser -->
+        <test-method is-config="true" signature="getResult(org.testng.ITestResult)[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:44 IST" name="getResult" finished-at="2026-03-01T16:21:44 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=logoutUser status=SUCCESS method=ContactListTest.logoutUser()[pri:10, instance:tests.ContactListTest@5b8dfcc1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getResult -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:tests.ContactListTest@5b8dfcc1]" started-at="2026-03-01T16:21:44 IST" name="tearDownReport" finished-at="2026-03-01T16:21:44 IST" duration-ms="401" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- tests.ContactListTest -->
+    </test> <!-- ContactList Tests -->
+  </suite> <!-- ContactList Suite -->
+</testng-results>

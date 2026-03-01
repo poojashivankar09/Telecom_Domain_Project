@@ -1,0 +1,13 @@
+
+
+<suite name="ContactList Suite">
+
+    <test name="ContactList Tests">
+
+        <classes>
+            <class name="tests.ContactListTest"/>
+        </classes>
+
+    </test>
+
+</suite>
